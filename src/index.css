@@ -1,13 +1,13 @@
 button{
     border: none;
     background-color: transparent;
-    color: white;
+    color: rgb(77, 0, 139);
     padding: 10px
   
     
 }
 button:hover{
-  background-color: rgb(160, 159, 159);
+  background-color: rgb(77, 0, 139);
   border-radius: 16px;
   
   

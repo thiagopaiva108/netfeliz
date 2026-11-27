@@ -33,7 +33,8 @@ function Login() {
   return (
     <div className="login-container">
       <form className="login-card" onSubmit={handleLogin}>
-        <img src="https://agenciapnz.com/wp-content/uploads/Logo-Netflix.png" alt="Netflix" />
+        <img src="/logo.png" alt="Netfeliz" className="login-logo"/>
+
         <h1>Entrar</h1>
         <p>Entre na sua conta</p>
 
