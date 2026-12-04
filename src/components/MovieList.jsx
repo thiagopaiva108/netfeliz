@@ -1,3 +1,4 @@
+
 import { useRef } from "react";
 import MovieCard from "./MovieCard";
 import "./MovieList.css";
@@ -5,10 +6,9 @@ import "./MovieList.css";
 function MovieList({ filmes, onSelectMovie }) {
   const listaRef = useRef(null);
 
-  // Repete a lista 3 vezes e gera um ID único para cada item repetido
   const filmesVisiveis = [...filmes, ...filmes, ...filmes].map((filme, index) => ({
     ...filme,
-    id: `${filme.id}-${index}` // Garante que cada item no React tenha uma `key` única
+    id: `${filme.id}-${index}`
   }));
 
   function moverLista(direcao) {
@@ -29,6 +29,7 @@ function MovieList({ filmes, onSelectMovie }) {
 
       <div className="movie-carousel">
         <button
+          style={{ color: "#9b5de5", border: "2px solid #9b5de5" }}
           className="seta seta-esquerda"
           onClick={() => moverLista(-1)}
           aria-label="Filmes anteriores"

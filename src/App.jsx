@@ -70,6 +70,54 @@ function HomePage() {
       descrição:"Patrick Bateman é um executivo bem-sucedido de Nova York que esconde uma personalidade violenta por trás de sua aparência impecável.",
       imagem: "https://image.tmdb.org/t/p/w500/9uGHEgsiUXjCNq8wdq4r49YL8A1.jpg",
       video: "/videos/psicopata-americano.mp4"
+    },
+    {
+    id: 6,
+    titulo: "Shrek 2",
+    ano: 2004,
+    genero: "Animação / Comédia",
+    duração: "1h 33min",
+    classificacao: "Livre",
+    destaque: "E viveram felizes para sempre... ou quase.",
+    descrição: "Shrek e Fiona viajam para conhecer os pais da princesa, mas a recepção não sai como esperado.",
+    imagem: "https://image.tmdb.org/t/p/w500/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg",
+    video: ""
+    },
+    {
+    id: 7,
+    titulo: "Gato de Botas 2: O Último Pedido",
+    ano: 2022,
+    genero: "Animação / Aventura",
+    duração: "1h 42min",
+    classificacao: "10+",
+    destaque: "A lenda vai além das nove vidas.",
+    descrição: "Depois de descobrir que já gastou quase todas as suas vidas, o Gato de Botas parte em busca da Estrela dos Desejos.",
+    imagem: "https://image.tmdb.org/t/p/w500/kuf6dutpsT0vSVehic3EZIqkOBt.jpg",
+    video: ""
+    },
+    {
+    id: 8,
+    titulo: "Jurassic Park",
+    ano: 1993,
+    genero: "Aventura / Ficção científica",
+    duração: "2h 7min",
+    classificacao: "12+",
+    destaque: "Uma aventura que saiu do controle.",
+    descrição: "Um parque com dinossauros recriados por engenharia genética se transforma em um lugar perigoso quando os sistemas de segurança falham.",
+    imagem: "https://image.tmdb.org/t/p/w500/b1xCNnyrPebIc7EWNZIa6jhb1Ww.jpg",
+    video: ""
+    },
+    {
+    id: 9,
+    titulo: "Homem-Aranha: Sem Volta Para Casa",
+    ano: 2021,
+    genero: "Ação / Aventura",
+    duração: "2h 28min",
+    classificacao: "12+",
+    destaque: "O multiverso está aberto.",
+    descrição: "Após sua identidade ser revelada, Peter Parker procura uma solução que acaba trazendo consequências inesperadas.",
+    imagem: "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+    video: ""
     }
   ];
 

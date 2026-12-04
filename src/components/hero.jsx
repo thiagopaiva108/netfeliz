@@ -1,11 +1,43 @@
 
-import { useState } from "react";
-import { Play, Info } from "lucide-react";
+import { useState, useEffect } from "react";
+import { Play, Info, Volume2, VolumeX } from "lucide-react";
 import "./hero.css";
 
 function Hero({ filme }) {
-  const [failedVideoId, setFailedVideoId] = useState(null);
-  const videoDisponivel = filme.video && failedVideoId !== filme.id;
+  const [mostrarTrailer, setMostrarTrailer] = useState(false);
+  const [falhaVideo, setFalhaVideo] = useState(false);
+  const [semSom, setSemSom] = useState(true);
+
+  // Reinicia o ciclo quando outro filme é selecionado
+  useEffect(() => {
+    setMostrarTrailer(false);
+    setFalhaVideo(false);
+    setSemSom(true);
+
+    const inicioTrailer = setTimeout(() => {
+      setMostrarTrailer(true);
+    }, 5000);
+
+    return () => clearTimeout(inicioTrailer);
+  }, [filme.id, filme.video]);
+
+  // Encerra o trailer após 1 minuto
+  useEffect(() => {
+    if (!mostrarTrailer) return;
+
+    const fimTrailer = setTimeout(() => {
+      setMostrarTrailer(false);
+    }, 60000);
+
+    return () => clearTimeout(fimTrailer);
+  }, [mostrarTrailer]);
+
+  const videoDisponivel =
+    filme.video && mostrarTrailer && !falhaVideo;
+
+  function encerrarTrailer() {
+    setMostrarTrailer(false);
+  }
 
   return (
     <section className="hero">
@@ -16,11 +48,11 @@ function Hero({ filme }) {
           src={filme.video}
           poster={filme.imagem}
           autoPlay
-          muted
-          loop
+          muted={semSom}
           playsInline
           preload="metadata"
-          onError={() => setFailedVideoId(filme.id)}
+          onEnded={encerrarTrailer}
+          onError={() => setFalhaVideo(true)}
           aria-hidden="true"
         />
       ) : (
@@ -31,6 +63,7 @@ function Hero({ filme }) {
           aria-hidden="true"
         />
       )}
+
       <div className="hero-overlay" aria-hidden="true" />
 
       <div className="hero-content">
@@ -54,7 +87,9 @@ function Hero({ filme }) {
           <span className="hd">5.1</span>
         </div>
 
-        <h2 id="movie-subtitle" className="hero-subtitle">{filme.destaque}</h2>
+        <h2 id="movie-subtitle" className="hero-subtitle">
+          {filme.destaque}
+        </h2>
 
         <p id="movie-description" className="hero-description">
           {filme.descrição}
@@ -70,6 +105,20 @@ function Hero({ filme }) {
             <Info size={20} />
             Mais informações
           </button>
+
+          {videoDisponivel && (
+            <button
+              className="more-button"
+              onClick={() => setSemSom(!semSom)}
+              aria-label={semSom ? "Ativar som" : "Desativar som"}
+            >
+              {semSom ? (
+                <VolumeX size={20} />
+              ) : (
+                <Volume2 size={20} />
+              )}
+            </button>
+          )}
         </div>
       </div>
     </section>

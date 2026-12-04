@@ -70,10 +70,10 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid #555;
+  border: 1px solid #9b5de5;
   border-radius: 6px;
-  background: rgba(34, 34, 34, 0.9);
-  color: red;
+  background: #222;
+  color: #9b5de5 !important;
   font-size: 20px;
   cursor: pointer;
   z-index: 2;
@@ -81,7 +81,7 @@
 }
 
 .seta:hover {
-  background: #444;
+  background: #7138b8;
 }
 
 @media (max-width: 600px) {

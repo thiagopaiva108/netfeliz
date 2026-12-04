@@ -1,124 +1,120 @@
-.register-container {
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-.register-container {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: black;
-    padding: 20px;
-    position: relative;
-    isolation: isolate;
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000;
+  padding: 20px;
 }
 
-.register-card {
+.login-card {
   width: 100%;
-  max-width: 420px;
-  padding: 35px;
+  max-width: 380px;
+  padding: 40px;
   display: flex;
   flex-direction: column;
   gap: 14px;
-  background-color: #252525;
+  background-color: #181818;
   border-radius: 8px;
-
   box-shadow:
     0 0 15px 5px rgba(128, 0, 255, 0.35),
     0 0 40px 15px rgba(77, 0, 139, 0.55);
-
-  position: relative;
-  z-index: 1;
 }
 
-.register-card img {
-  width: 250px;
+.login-logo {
+  width: 270px;
   max-width: 100%;
   height: auto;
+  display: block;
+  margin: 0 auto 20px;
   object-fit: contain;
-  align-self: center;
-  margin-bottom: 20px;
 }
 
-.register-card h1 {
-  color: rgb(128, 78, 168) !important;
+.login-card h1 {
+  color: rgb(128, 78, 168);
   text-align: center;
 }
 
-.register-card > p {
-  color: #777;
+.login-card p {
+  color: #888;
   text-align: center;
   margin-bottom: 8px;
 }
 
-.register-card label {
-  color: rgb(128, 78, 168) !important;
+.login-card label {
+  color: rgb(128, 78, 168);
   font-weight: bold;
 }
 
-.register-card input {
+.login-card input {
   width: 100%;
   padding: 12px;
   border: none;
   color: white;
   border-radius: 8px;
   font-size: 15px;
-  background-color: #282D29;
+  background-color: #282d29;
 }
 
-.register-card input:focus {
-  outline: none !important;
-  border: 2px solid #a020f0 !important;
-  box-shadow: 0 0 5px #a020f0,
-              0 0 15px #a020f0,
-              0 0 25px #7200ca !important;
-  transition: 0.2s;
+.login-card input:focus-visible {
+  outline: 2px solid #a020f0;
 }
 
-.register-card button {
+.login-card button {
   margin-top: 10px;
   padding: 13px;
   border: none;
   border-radius: 8px;
-  background: rgb(77, 0, 139) !important;
+  background: rgb(77, 0, 139);
   color: white;
   font-size: 16px;
   font-weight: bold;
   cursor: pointer;
 }
 
-.register-card button:hover {
-  background: rgb(141, 1, 255) !important;
+.login-card button:hover {
+  background: rgb(141, 1, 255);
 }
 
-.register-card a {
+.login-card a {
   color: white;
   text-decoration: none;
 }
 
-.register-card .auth-switch {
+.login-card .auth-switch {
   color: #aaa;
   margin-top: 5px;
 }
 
-.register-card .auth-error {
+.login-card .auth-error {
   color: #ff8585;
   text-align: left;
   margin: 0;
 }
 
 @media (max-width: 480px) {
-  .register-card {
+  .login-card {
     padding: 28px 22px;
   }
 }
 
-.register-card {
+.login-card {
   position: relative;
   isolation: isolate;
 }
 
-.register-card::before {
+.login-card::before {
   content: "";
   position: absolute;
   inset: -15px;
